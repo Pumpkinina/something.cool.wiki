@@ -1,24 +1,4 @@
 Welcome to the something-cool wiki!
-<!DOCTYPE html>
-<head>
-<script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
-<script>
-var settings = {
-  "async": true,
-  "crossDomain": true,
-  "url": "https://api.openweathermap.org/surfreport/25&days=1",
-  "method": "GET"
-}
+Returns information about surfing conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
 
-$.ajax(settings).done(function (response) {
-  console.log(response);
-  $("#surfheight").append(response.surfreport.conditions);
-});
-</script>
-</head>
-<body>
-<h2>Surf Height</h2>
-<div id="surfheight"></div>
-</body>
-</html>
-
+{beachId} refers to the ID for the beach you want to look up. All Beach ID codes are available from our site.
